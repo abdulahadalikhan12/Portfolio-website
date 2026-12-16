@@ -16,7 +16,7 @@ export default function About() {
         >
           <h2 className="text-5xl md:text-7xl font-black mb-8 text-white tracking-tighter">About Me</h2>
           <p className="text-xl md:text-3xl text-zinc-300 font-light leading-snug">
-            AI Engineer and Artificial Intelligence student with hands-on experience building production-grade AI systems. 
+            Final-year AI student at GIKI who builds things that ship: LLM agents, RAG systems and the backends around them.
           </p>
         </motion.div>
 
@@ -28,7 +28,7 @@ export default function About() {
           className="flex-1"
         >
           <p className="text-lg md:text-xl text-zinc-400 font-light leading-relaxed">
-            I specialize in LLM-powered agents, end-to-end ML pipelines, and scalable MLOps workflows, focusing on real-world impact. Combining academic rigor with practical engineering to build intelligent tools that automate efficiently and scale beautifully.
+            Two internships so far: agents that automate accounts payable at Orblogic, and backend work on a synthetic-data platform at Adept Tech. Before any of that I started a design studio at 16 that paid for my degree. I graduate in May 2027 and I'm open to remote projects with small teams.
           </p>
         </motion.div>
         

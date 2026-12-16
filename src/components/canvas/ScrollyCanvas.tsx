@@ -153,7 +153,7 @@ export default function ScrollyCanvas({ frameCount }: { frameCount: number }) {
                             Abdul Ahad Ali Khan
                         </h1>
                         <p className="text-xl md:text-3xl text-zinc-300 font-light tracking-wide text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
-                            AI/ML Engineer
+                            AI Engineer · LLM agents, RAG, MLOps
                         </p>
                     </motion.div>
 

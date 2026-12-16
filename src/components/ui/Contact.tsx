@@ -23,11 +23,11 @@ export default function Contact() {
             
             <h2 className="text-3xl md:text-5xl font-bold text-white mb-4 tracking-tight">Looking for my CV?</h2>
             <p className="text-zinc-400 text-lg md:text-xl font-light mb-10 text-center max-w-lg">
-              Grab a detailed copy of my latest experience, technical skills, and operational background.
+              One page: experience, projects, education and skills. Updated December 2026.
             </p>
             <div className="inline-block pointer-events-auto z-10 relative">
               <MagneticButton 
-                onClick={() => window.open('https://drive.google.com/file/d/1eYhD5tZ-99FFbnxpo5HzssO9IGltpHm6/view?usp=sharing', '_blank')}
+                onClick={() => window.open('/Abdul_Ahad_Ali_Khan_CV.pdf', '_blank')}
                 className="bg-white text-black hover:bg-neutral-200 shadow-[0_0_40px_rgba(255,255,255,0.15)]"
               >
                 <div className="block px-10 py-5 w-full h-full font-semibold text-lg cursor-pointer">

@@ -17,11 +17,11 @@ const projects = [
     repoLink: 'https://github.com/abdulahadalikhan12/Cloud-Intelligence-Platform',
     description: 'End-to-End ML System for real-time environmental intelligence',
     bullets: [
-        'Designed and deployed a production-grade ML platform for real-time environmental intelligence using Random Forest, XGBoost, Logistic Regression, and Linear Regression, achieving 87% classification accuracy and 0.85 F1-score.',
+        'Built and deployed an air-quality ML platform (Random Forest, XGBoost, logistic and linear regression) reaching 87% classification accuracy and 0.85 F1.',
         'Reduced PM2.5 regression RMSE to 18.9 through advanced feature engineering and hyperparameter tuning.',
         'Implemented full MLOps lifecycle including model validation (DeepChecks), automated testing (PyTest), CI/CD pipelines (GitHub Actions), containerization (Docker), and orchestration (Prefect).',
         'Built scalable REST APIs using FastAPI for automated data ingestion and inference serving.',
-        'Applied PCA and K-Means clustering to segment cities into environmental risk zones, improving decision-making efficiency by 40%.'
+        'Applied PCA and K-Means clustering to group cities into environmental risk zones.'
     ]
   },
   { 
@@ -45,12 +45,12 @@ const projects = [
     title: 'Cred AI', 
     category: 'Fintech & AI Scoring', 
     image: credAiImg.src, 
-    date: 'Ongoing',
+    date: 'Fall 2025',
     mainLink: 'https://cred-ai-giki.vercel.app/',
     repoLink: 'https://github.com/M-Nabeegh/cred-ai-giki',
     description: 'AI-driven alternative credit scoring system evaluating individuals using telecom and utility data.',
     bullets: [
-        'Introduction & Vision: Bridges the gap for millions lacking formal credit history by providing fair, fast alternative credit scoring.',
+        'Team project for GIKI CS-391 (Entrepreneurship): ran 11+ structured user interviews and pitched the concept to an incubator.',
         'Competitive Edge: Uses publicly available alternative data sources (telco and utility behavior) to target unbanked users, introducing a two-tier loan model with instant AI scoring.',
         'Technical Approach: Developed as a mobile-first software solution featuring an AI scoring module, User module for loan application, and Admin panel for verification.',
         'Feature Highlights: Dynamic credit score generator (0–850), document upload system for >PKR 500k manual reviews, and detailed score insight tracking.'

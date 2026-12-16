@@ -9,7 +9,7 @@ const skillCategories = [
   },
   {
     title: 'Frameworks & Libraries',
-    skills: ['PyTorch', 'TensorFlow', 'Mindspore', 'scikit-learn', 'LangChain', 'LangGraph', 'FAISS', 'FastAPI', 'Tavily', 'NumPy', 'Pandas', 'OpenCV']
+    skills: ['PyTorch', 'TensorFlow', 'scikit-learn', 'LangChain', 'LangGraph', 'FAISS', 'FastAPI', 'Tavily', 'NumPy', 'Pandas', 'OpenCV', 'PostgreSQL']
   },
   {
     title: 'MLOps & Deployment',
@@ -17,7 +17,7 @@ const skillCategories = [
   },
   {
     title: 'Programming',
-    skills: ['Python', 'C++', 'SQL', 'Java']
+    skills: ['Python', 'SQL', 'TypeScript', 'C++', 'Java']
   }
 ]
 

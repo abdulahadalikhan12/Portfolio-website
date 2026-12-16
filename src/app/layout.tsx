@@ -8,8 +8,8 @@ import Navbar from '@/components/ui/Navbar'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Portfolio | Creative Developer',
-  description: 'High-end Scrollytelling Portfolio',
+  title: 'Abdul Ahad Ali Khan | AI Engineer',
+  description: 'Abdul Ahad Ali Khan: final-year AI student and AI engineer building LLM agents, RAG systems and Python backends. Open to remote work and collaborations.',
 }
 
 export default function RootLayout({
