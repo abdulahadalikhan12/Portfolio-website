@@ -15,13 +15,13 @@ const projects = [
     date: 'Oct 2025 – Dec 2025',
     mainLink: 'https://cloud-intelligence-platform.abdulahadalikhan12.workers.dev/',
     repoLink: 'https://github.com/abdulahadalikhan12/Cloud-Intelligence-Platform',
-    description: 'End-to-End ML System for real-time environmental intelligence',
+    description: 'Weather and air-quality API for 120+ cities, with semantic city search',
     bullets: [
-        'Built and deployed an air-quality ML platform (Random Forest, XGBoost, logistic and linear regression) reaching 87% classification accuracy and 0.85 F1.',
-        'Reduced PM2.5 regression RMSE to 18.9 through advanced feature engineering and hyperparameter tuning.',
-        'Implemented full MLOps lifecycle including model validation (DeepChecks), automated testing (PyTest), CI/CD pipelines (GitHub Actions), containerization (Docker), and orchestration (Prefect).',
-        'Built scalable REST APIs using FastAPI for automated data ingestion and inference serving.',
-        'Applied PCA and K-Means clustering to group cities into environmental risk zones.'
+        'Built a FastAPI backend that pulls live weather and air-quality data from Open-Meteo, with endpoints for forecasts, city rankings and comparisons.',
+        'Added semantic search over city summaries using sentence-transformers and FAISS.',
+        'Chained three steps (ingestion, analysis, recommendation) that turn raw readings into a short report for each city.',
+        'Wrote training code for random-forest AQI-risk and PM2.5 models, plus PCA and K-Means to group cities by climate and pollution.',
+        'Set up linting, pytest and Docker builds in GitHub Actions, with automatic deployment to Hugging Face Spaces.'
     ]
   },
   { 

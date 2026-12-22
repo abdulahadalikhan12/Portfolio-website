@@ -13,7 +13,7 @@ const skillCategories = [
   },
   {
     title: 'MLOps & Deployment',
-    skills: ['Docker', 'Vercel', 'CI/CD', 'GitHub Actions', 'MLFlow', 'Prefect', 'DeepChecks', 'REST APIs']
+    skills: ['Docker', 'Vercel', 'CI/CD', 'GitHub Actions', 'MLFlow', 'REST APIs']
   },
   {
     title: 'Programming',
