@@ -8,6 +8,36 @@ import nexusHealthImg from '../project_images/nexus_health.png'
 import credAiImg from '../project_images/cred-ai.png'
 import wiiLearnImg from '../project_images/wiilearn.png'
 const projects = [
+  {
+    id: 5,
+    title: 'Agent Replay Bench',
+    category: 'Agent Reliability',
+    cover: 'linear-gradient(145deg, #203523 0%, #657443 48%, #cfe283 100%)',
+    date: 'Dec 2026',
+    mainLink: 'https://abdulahadalikhan12.github.io/agent-replay-bench/',
+    repoLink: 'https://github.com/abdulahadalikhan12/agent-replay-bench',
+    description: 'A browser workbench and CI gate for regressions in recorded AI agent sessions.',
+    bullets: [
+      'Import a Pi JSONL session without uploading it, then compare recorded tool calls, context checks, and token use.',
+      'Jump from a failed check to the underlying events. The Pi adapter follows one branch and flags when compaction splits a retained tool result from its call.',
+      'Four synthetic fixture pairs isolate lost tool receipts, stale citations, orphan results, and token budget overruns.',
+    ],
+  },
+  {
+    id: 6,
+    title: 'Evidence Impact Lab',
+    category: 'Evidence Traceability',
+    cover: 'linear-gradient(145deg, #202638 0%, #405677 48%, #b9c4d5 100%)',
+    date: 'Dec 2026',
+    mainLink: 'https://abdulahadalikhan12.github.io/evidence-impact-lab/',
+    repoLink: 'https://github.com/abdulahadalikhan12/evidence-impact-lab',
+    description: 'A review workbench for versioned requirements and AI-proposed evidence links.',
+    bullets: [
+      'Compare two product QA snapshots and see which evidence links need review after a revision.',
+      'Trace each decision through the relevant requirement and evidence records, with reproducible checks on synthetic QA data.',
+      'Use the browser review queue or run the same checks from a Node.js CLI.',
+    ],
+  },
   { 
     id: 4, 
     title: 'WiiLearn', 
@@ -77,6 +107,10 @@ const projects = [
 
 type ProjectType = typeof projects[0]
 
+function projectCover(project: ProjectType) {
+  return project.cover ?? `url(${project.image})`
+}
+
 function ProjectCard({ project, onClick }: { project: ProjectType, onClick: () => void }) {
   const ref = useRef<HTMLDivElement>(null)
   
@@ -112,18 +146,17 @@ function ProjectCard({ project, onClick }: { project: ProjectType, onClick: () =
       ref={ref}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      onClick={onClick}
       style={{
         rotateX,
         rotateY,
         transformStyle: "preserve-3d",
       }}
-      className="relative group w-full aspect-square rounded-3xl overflow-hidden cursor-pointer shadow-2xl"
+      className="relative group w-full aspect-square rounded-3xl overflow-hidden shadow-2xl"
     >
       <div className="absolute inset-0 bg-neutral-900/50 backdrop-blur-xl z-0" />
       <div 
         className="absolute inset-0 z-10 opacity-60 mix-blend-overlay transition-transform duration-700 group-hover:scale-105" 
-        style={{ backgroundImage: `url(${project.image})`, backgroundSize: 'cover', backgroundPosition: 'center' }} 
+        style={{ backgroundImage: projectCover(project), backgroundSize: 'cover', backgroundPosition: 'center' }}
       />
       <div className="absolute inset-0 z-20 bg-gradient-to-t from-black/90 via-black/20 to-transparent" />
       
@@ -134,6 +167,12 @@ function ProjectCard({ project, onClick }: { project: ProjectType, onClick: () =
       
       {/* Hover glow */}
       <div className="absolute inset-0 z-40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none rounded-3xl border border-white/20" style={{boxShadow: 'inset 0 0 50px rgba(255,255,255,0.1)'}} />
+      <button
+        type="button"
+        aria-label={`View project: ${project.title}`}
+        onClick={onClick}
+        className="absolute inset-0 z-50 cursor-pointer rounded-3xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-white"
+      />
     </motion.div>
   )
 }
@@ -191,7 +230,7 @@ export default function ProjectsGrid() {
             >
                 {/* Hero Header of Modal */}
                 <div className="relative h-48 md:h-64 w-full shrink-0">
-                    <div className="absolute inset-0 opacity-40 mix-blend-overlay" style={{ backgroundImage: `url(${selectedProject.image})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
+                    <div className="absolute inset-0 opacity-40 mix-blend-overlay" style={{ backgroundImage: projectCover(selectedProject), backgroundSize: 'cover', backgroundPosition: 'center' }} />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#0f0f0f] via-black/40 to-transparent" />
                     
                     {/* Close Button */}
