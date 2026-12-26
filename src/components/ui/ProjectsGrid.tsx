@@ -9,6 +9,36 @@ import credAiImg from '../project_images/cred-ai.png'
 import wiiLearnImg from '../project_images/wiilearn.png'
 const projects = [
   {
+    id: 7,
+    title: 'Close Control Lab',
+    category: 'Workflow Reliability',
+    cover: 'linear-gradient(145deg, #182a40 0%, #296764 55%, #a2d7bf 100%)',
+    date: 'Dec 2026',
+    mainLink: 'https://abdulahadalikhan12.github.io/close-control-lab/',
+    repoLink: 'https://github.com/abdulahadalikhan12/close-control-lab',
+    description: 'A synthetic month-end close sandbox with specialist checks, named approvals, and repeat-safe posting.',
+    bullets: [
+      'Run balance, source, and duplicate checks in separate browser workers, then route the same journal revision through two sign-off gates.',
+      'The Node.js CLI persists cases, approval revisions, postings, and request receipts in SQLite.',
+      'Two concurrent posting requests with the same ID return the same receipt and produce one posting and one posting audit event.',
+    ],
+  },
+  {
+    id: 8,
+    title: 'Visibility Drift Lab',
+    category: 'Analytics Engineering',
+    cover: 'linear-gradient(145deg, #40291f 0%, #a65d38 54%, #efc185 100%)',
+    date: 'Dec 2026',
+    mainLink: 'https://abdulahadalikhan12.github.io/visibility-drift-lab/',
+    repoLink: 'https://github.com/abdulahadalikhan12/visibility-drift-lab',
+    description: 'An AI-search measurement workbench that checks whether a visibility change holds on matched observations.',
+    bullets: [
+      'Quarantines invalid and duplicate captures, then compares pooled visibility with the same prompt, model, market, and replicate cohort.',
+      'A synthetic fixture exposes a reversal between pooled and matched visibility when coverage changes.',
+      'The Node.js CLI imports capture files into a SQLite mart for SQL reporting with failed, missing, and matched observation counts.',
+    ],
+  },
+  {
     id: 5,
     title: 'Agent Replay Bench',
     category: 'Agent Reliability',
