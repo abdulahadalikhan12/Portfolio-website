@@ -9,6 +9,22 @@ import credAiImg from '../project_images/cred-ai.png'
 import wiiLearnImg from '../project_images/wiilearn.png'
 const projects = [
   {
+    id: 10,
+    title: 'Replenishment Replay',
+    category: 'Supply Chain & Workflow Reliability',
+    cover: 'linear-gradient(145deg, #142b2c 0%, #1b675c 58%, #b7e0bc 100%)',
+    date: 'Dec 2026',
+    mainLink: 'https://abdulahadalikhan12.github.io/replenishment-replay/',
+    repoLink: 'https://github.com/abdulahadalikhan12/replenishment-replay',
+    visualLink: 'https://abdulahadalikhan12.github.io/replenishment-replay/docs/portfolio.png',
+    description: 'A budget-constrained inventory planner using public retail sales, with simulated supplier terms and a restartable SQLite workflow.',
+    bullets: [
+      'Compare suggested and funded quantities across eight stock codes using lead times, case sizes, minimum order quantities, and a purchasing budget.',
+      'Use a 14-day holdout to compare the daily mean with a same-weekday median using the same training cutoff.',
+      'Recover from an interrupted plan, verify the stored output before approval, and create a single simulated outbox on repeated release calls.',
+    ],
+  },
+  {
     id: 9,
     title: 'Release Gate Lab',
     category: 'Agent Evaluation & CI',
@@ -16,6 +32,7 @@ const projects = [
     date: 'Dec 2026',
     mainLink: 'https://abdulahadalikhan12.github.io/release-gate-lab/',
     repoLink: 'https://github.com/abdulahadalikhan12/release-gate-lab',
+    visualLink: 'https://abdulahadalikhan12.github.io/release-gate-lab/docs/portfolio.png',
     description: 'A browser workbench and CI gate for paired agent traces, with quality, latency, and token budgets by workflow.',
     bullets: [
       'Pair a baseline and candidate on the same scenarios and replicates, then exclude duplicated, quarantined, or invalid evidence.',
@@ -313,6 +330,17 @@ export default function ProjectsGrid() {
                             </div>
                         ))}
                     </div>
+
+                    {selectedProject.visualLink && (
+                        <a
+                            href={selectedProject.visualLink}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex text-sm font-semibold text-zinc-200 underline underline-offset-4 hover:text-white mb-6"
+                        >
+                            View results graphic ↗
+                        </a>
+                    )}
 
                     {/* Action Buttons */}
                     <div className="flex flex-col sm:flex-row gap-4 pt-8 border-t border-white/5">
