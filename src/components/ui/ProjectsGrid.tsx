@@ -9,6 +9,21 @@ import credAiImg from '../project_images/cred-ai.png'
 import wiiLearnImg from '../project_images/wiilearn.png'
 const projects = [
   {
+    id: 9,
+    title: 'Release Gate Lab',
+    category: 'Agent Evaluation & CI',
+    cover: 'linear-gradient(145deg, #172039 0%, #405aab 56%, #b1c7f7 100%)',
+    date: 'Dec 2026',
+    mainLink: 'https://abdulahadalikhan12.github.io/release-gate-lab/',
+    repoLink: 'https://github.com/abdulahadalikhan12/release-gate-lab',
+    description: 'A browser workbench and CI gate for paired agent traces, with quality, latency, and token budgets by workflow.',
+    bullets: [
+      'Pair a baseline and candidate on the same scenarios and replicates, then exclude duplicated, quarantined, or invalid evidence.',
+      'In the synthetic demo, the candidate spends 34 fewer tokens per matched run overall but 73 more in routing and escalation. The release is blocked.',
+      'Evaluate in the browser or use the Node.js CLI to store reports and review decisions in SQLite with reproducible receipts.',
+    ],
+  },
+  {
     id: 7,
     title: 'Close Control Lab',
     category: 'Workflow Reliability',
